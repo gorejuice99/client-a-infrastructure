@@ -1,0 +1,23 @@
+#Terraform working directories
+**/.terraform/*
+
+#Terraform state
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+#Plans
+*.tfplan
+
+#Local variable files
+*.tfvars
+
+#Crash logs
+crash.log
+crash.*.log
+
+# macOS
+.DS_Store
+
+#Packages
+*.pkg
