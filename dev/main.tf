@@ -14,7 +14,7 @@ module "network" {
 }
 
 module "eks" {
-  source = "git::https://github.com/gorejuice99/terraform-aws-eks-platform-modules.git//modules/eks?ref=v1.0.0"
+  source = "git::https://github.com/gorejuice99/terraform-aws-eks-platform-modules.git//modules/eks?ref=v1.1.0"
 
   project_name = var.project_name
   environment  = var.environment
